@@ -2,6 +2,14 @@
 
 This file describes what sources we have in each dump CSV file.
 
+In `dumps/dump_2026-12-02T12:36:40.802Z.csv` we have following sources :
+ - `camerci` from 2026-11-30
+ - `parisPoliceArcgis` from 2026-11-30
+ - `sousSurveillanceNet` from 2026-07-31
+ - `surveillanceUnderSurveillance` in france from 2026-11-30
+ - `umapAngers` from 2026-11-30
+ - `umapChambery` from 2026-11-30
+
 In `dumps/dump_2026-10-25T11:27:08.565Z.csv` we have following sources :
  - `camerci` from 2026-10-25
  - `parisPoliceArcgis` from 2026-10-25
